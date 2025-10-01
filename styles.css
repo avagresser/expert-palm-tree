@@ -1,0 +1,64 @@
+h1 {
+  color: rgb(255, 0, 0);
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(255, 255, 255);
+}
+
+p {
+  color: rgb(0, 0, 0);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Helvetica", "Arial", sans-serif;
+}
+
+p {
+  font-family: "Helvetica", "Arial", sans-serif;
+}
+body {
+  color: #c70707;                            /* Dark gray */
+  background-color: #ffffff;    /* Light gray */
+  font-size: 18px;
+}
+
+h1 {
+  font-size: 2em;
+}
+
+h2 {
+  font-size: 1.6em;
+}
+
+body {
+	padding: 1em; 
+	margin: 0 auto;
+
+}
+
+h1 {
+  text-align: center;
+}
+
+chick {
+  text-align: center;
+}
+
+a {
+  color: #ffffff;                            /* Dark gray */
+  background-color: #c62626;    /* Light gray */
+  font-size: 20px;
+text-decoration: underline;
+box-align:center
+}
+
+img{
+  display: block;
+  margin: auto;
+  width: 300px;
+  height: 200px;
+}
+
+p{
+  color: #c70707; 
+}
+
